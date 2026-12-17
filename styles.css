@@ -3,3 +3,7 @@
 
 .stamp-v2{display:block;width:100%}.stamp-v2 img{display:block;width:100%;height:auto;aspect-ratio:900/1140;filter:drop-shadow(0 3px 7px rgba(70,42,25,.2))}
 .detail-stamp{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}.detail-stamp::before,.detail-stamp::after,.stamp-card::before,.stamp-card::after{display:none!important}.stamp-card{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+
+/* tatlı harita */
+.leaflet-tile-pane{filter:sepia(.55) saturate(.8) hue-rotate(-10deg) brightness(1.04) contrast(.92)}
+.leaflet-container{background:#f3e9dc}
