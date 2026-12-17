@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Kahve günlüğü",
+  "short_name": "Kahve",
+  "description": "Kahve anılarınızı posta pulu gibi saklayın.",
+  "lang": "tr-TR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5efe5",
+  "theme_color": "#f5efe5",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
